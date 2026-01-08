@@ -100,4 +100,5 @@ SELECT
 FROM tb_pizzas p 
 INNER JOIN tb_categorias c 
 ON p.categorias_id = c.id
-WHERE c.tipo = "Doce";
+WHERE c.tipo = "Doce"
+ORDER BY nome_pizza;
